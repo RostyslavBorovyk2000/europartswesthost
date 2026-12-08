@@ -13,7 +13,7 @@
 | 5 | Чому КПП Manitou не перемикає передачі або смикається? | Manitou | кпп manitou ремонт, не їде вперед | kpp, service | опубліковано 2026-11-17 → blog/kpp-manitou-ne-peremykaie.html |
 | 6 | Що вигідніше: ремонт гідроциліндра чи новий? | Manitou, JCB | ремонт гідроциліндра навантажувача | restoration, hydraulic | опубліковано 2026-11-24 → blog/remont-gidrotsylindra-chy-novyi.html |
 | 7 | Чому тече міст на JCB Loadall і як це виправити? | JCB | міст jcb тече, ремонт моста jcb | axle, reducer, service | опубліковано 2026-12-01 → blog/teche-mist-jcb-loadall.html |
-| 8 | Оригінальні чи неоригінальні запчастини для Manitou і JCB: що краще? | Manitou, JCB | запчастини manitou оригінал аналог | to, other | чекає |
+| 8 | Оригінальні чи неоригінальні запчастини для Manitou і JCB: що краще? | Manitou, JCB | запчастини manitou оригінал аналог | to, other | опубліковано 2026-12-08 → blog/originalni-chy-neoriginalni-zapchastyny.html |
 | 9 | Що означають попередження на панелі Manitou і коли зупинятись? | Manitou | помилки manitou, діагностика manitou | electric, service | чекає |
 | 10 | Як знайти запчастину до навантажувача за артикулом чи серійним номером? | Manitou, JCB | запчастини до телескопічного навантажувача | other, to | чекає |
 | 11 | Як працює виїзний ремонт навантажувача і чим він вигідніший за евакуатор? | Manitou, JCB | виїзний ремонт manitou, ремонт jcb Хмельницький | service | чекає |
